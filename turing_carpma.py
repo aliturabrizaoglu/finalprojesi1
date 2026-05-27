@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
 Final Ödev 1: Turing Makinesi ile Binary Çarpma Hesaplayıcı
 ============================================================
